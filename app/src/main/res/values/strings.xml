@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">MedsEye</string>
+    <string name="app_name_sub">AI Drug Safety · Lebanon</string>
+
+    <!-- Camera screen -->
+    <string name="scan_hint">صوّر علبة الدواء أو اختر من المعرض</string>
+    <string name="scan_button">تعرف على الدواء</string>
+
+    <!-- Loading states -->
+    <string name="analyzing">جاري التعرف على الدواء…\nانتظر لحظة</string>
+    <string name="verifying">جاري التحقق من قاعدة بيانات الأدوية…</string>
+
+    <!-- Result screen -->
+    <string name="read_aloud">اسمع الشرح</string>
+    <string name="scan_again">مسح دواء آخر</string>
+
+    <!-- Errors -->
+    <string name="error_retry">حاول مرة ثانية</string>
+    <string name="error_camera_permission">MedsEye يحتاج إذن الكاميرا لتصوير علب الأدوية</string>
+    <string name="error_generic">صار خطأ غير متوقع. حاول مرة ثانية.</string>
+    <string name="error_blurry">الصورة مش واضحة كفاية. قرّب الكاميرا وحاول مرة ثانية.</string>
+
+    <!-- TTS -->
+    <string name="tts_unavailable">ميزة القراءة الصوتية غير متوفرة على هذا الجهاز</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_scan_button">زر تصوير علبة الدواء</string>
+    <string name="cd_read_aloud">زر قراءة الشرح بصوت عال</string>
+</resources>

@@ -1,0 +1,28 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Gemma 4 model — 2.4 GB, excluded from git
+# Download from: https://huggingface.co/litert-community
+# See app/src/main/assets/MODEL_SETUP.txt for instructions
+*.litertlm
+
+# Claude Code session files
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+.kotlin/

@@ -1,0 +1,48 @@
+GEMMA 4 MODEL SETUP — LiteRT-LM
+================================
+
+Place your Gemma 4 model file in this directory:
+  app/src/main/assets/gemma4_multimodal.litertlm
+
+NOTE: The app previously used MediaPipe's .task format.
+It now uses LiteRT-LM's native .litertlm format.
+Do NOT use the old .task files — they are not compatible.
+
+Download the .litertlm model
+─────────────────────────────
+Option 1 – Hugging Face LiteRT Community (recommended):
+  https://huggingface.co/litert-community
+  Model: gemma-4-E2B-it-litert-lm
+
+Option 2 – Google AI Edge Gallery app (test on-device first):
+  https://play.google.com/store/apps/details?id=com.google.android.ai.edge.gallery
+
+Rename the downloaded file to:
+  gemma4_multimodal.litertlm
+
+Hardware requirements
+──────────────────────
+Minimum:  Snapdragon 8 Gen 2 / Dimensity 9200 · 8 GB RAM
+Optimal:  Snapdragon 8 Elite / Tensor G4 · 12 GB RAM
+Backend:  GPU (Adreno/Mali via Vulkan) auto-selected; falls back to CPU
+
+Build note
+──────────
+app/build.gradle.kts contains:
+  noCompress += "litertlm"
+This prevents Gradle from compressing the model inside the APK,
+which is required for LiteRT-LM's mmap-based loading.
+
+Privacy / Offline
+──────────────────
+The model runs 100% on-device. INTERNET permission is not declared.
+The first launch copies the asset to internal storage (~2 GB write).
+Subsequent launches use the cached copy and start in ~5-30 seconds
+depending on device GPU speed.
+
+Git
+────
+The .litertlm file is excluded from git (file too large).
+Each developer must download it independently.
+Add to .gitignore:
+  *.litertlm
